@@ -1,2 +1,2 @@
 # projekt
-seminar programieren
+seminar 
